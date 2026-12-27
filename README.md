@@ -19,6 +19,7 @@ Your code and prompts go only to your Ollama server, which runs on your own mach
 - [Development](#development)
 - [Troubleshooting](#troubleshooting)
 - [Known limits](#known-limits)
+- [License](#license)
 
 ## Features
 
@@ -264,3 +265,7 @@ The tests do not need Ollama. A scripted model drives the real agent loop, parse
 - Replies are limited to 2048 tokens, so writing a large file in one step can fail. The agent reports this and leaves the file unchanged.
 - Commands cannot ask for input, and long-running programs such as development servers are stopped at the time limit.
 - Replies appear all at once instead of streaming.
+
+## License
+
+[MIT](LICENSE)
