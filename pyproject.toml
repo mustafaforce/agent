@@ -13,11 +13,11 @@ dependencies = ["ollama>=0.4", "rich>=13"]
 dev = ["pytest>=8", "ruff>=0.6"]
 
 [project.scripts]
-void-agent = "agent:main"
+void-agent = "void_agent.__main__:main"
 
-[tool.setuptools]
-py-modules = ["agent"]
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = ["src", "tests"]
 testpaths = ["tests"]
